@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diyorbek Abduqosimov | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">DA.</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="showPage('home')">Asosiy</a></li>
+            <li><a href="#" onclick="showPage('about')">Men haqimda</a></li>
+            <li><a href="#" onclick="showPage('experience')">Tajriba</a></li>
+            <li><a href="#" onclick="showPage('contact')">Aloqa</a></li>
+        </ul>
+    </nav>
+
+    <main id="content">
+        <section id="home" class="page active">
+            <div class="hero-content">
+                <h1>Diyorbek <br><span>Abduqosimov</span></h1>
+                <p>TDIU | Axborot tizimlari va texnologiyalari talabasi</p>
+                <button class="btn" onclick="showPage('about')">Batafsil tanishish</button>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <h2>Ismimning ma'nosi</h2>
+            <div class="meaning-card">
+                <p><strong>Diyor</strong> — yurt, vatan, o‘lka.</p>
+                <p><strong>Bek</strong> — hukmdor va zodagon.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fab fa-python"></i> Python</div>
+                <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+            </div>
+        </section>
+
+        <section id="experience" class="page">
+            <h2>Ish tajribasi</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>MyTeacher Company</h3>
+                    <span>Sotuv top seller</span>
+                </div>
+                <div class="timeline-item">
+                    <h3>Havas Food MCHJ</h3>
+                    <span>Sotuvchi kassir</span>
+                </div>
+                <div class="timeline-item">
+                    <h3>Hozirda</h3>
+                    <span>Kuryerlik faoliyati</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <h2>Bog'lanish</h2>
+            <div class="contact-links">
+                <a href="tel:+998880390709" class="c-link"><i class="fas fa-phone"></i> +998 88 039 07 09</a>
+                <a href="https://t.me/Diyorbek_Abduqosimov" class="c-link"><i class="fab fa-telegram"></i> Telegram</a>
+                <a href="mailto:abduqosimov001@gmail.com" class="c-link"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
